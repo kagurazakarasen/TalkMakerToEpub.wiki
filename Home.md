@@ -2,5 +2,9 @@
 
 * [トークメーカー](https://talkmaker.com/)で作成したストーリーをEpub形式に変換するツールです。
 
-* [Zipダウンロード](https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip)
-* ↑こちらからダウンロードしたファイルを解凍し、TalkMakerフォルダ内にあるスクリプトを実行します
+* [ダウンロード（zip）](https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip)
+
+こちら↑からダウンロードしたファイルを解凍してください。TalkMakerフォルダ内にpythonスクリプトが入っています。
+
+
+
