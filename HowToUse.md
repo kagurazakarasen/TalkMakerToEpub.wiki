@@ -6,7 +6,7 @@
 * beautifulsoup4
 * Sigil (0.9以上）
 
-[https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip](Zipファイル)を解凍します。
+[https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip](https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip)をダウンロードし、解凍します。
 
 ※ここでは、c:\workに解凍してみました。
 
