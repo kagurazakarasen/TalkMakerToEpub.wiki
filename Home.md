@@ -18,6 +18,10 @@ by 神楽坂らせん version 0.001
 
 今のところは、吹き出しとしてではなく、キャラの画像のわきに回り込みテキストでセリフを流し込む仕様です。
 
+## 簡単な使い方説明
+[HouToUse](https://github.com/kagurazakarasen/TalkMakerToEpub/wiki/HowToUse) ページをご覧ください。
+
+
 ## 環境
 
 開発＆試験環境は
