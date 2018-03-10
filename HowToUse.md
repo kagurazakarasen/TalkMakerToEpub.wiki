@@ -1,6 +1,12 @@
 # 簡単な使い方
 
-Zipファイルを解凍します。
+まずこれらをインストールしておきます。
+
+* Python 3.5以上
+* beautifulsoup4
+* Sigil (0.9以上）
+
+[https://github.com/kagurazakarasen/TalkMakerToEpub/archive/master.zip](Zipファイル)を解凍します。
 
 ※ここでは、c:\workに解凍してみました。
 
@@ -54,7 +60,7 @@ Textフォルダには
 
 ### Sigilさん登場！
 
-ここで、Sigilを起動しましょう。
+ここで、Sigilさんを起動しましょう。
 
 ![Sigilさま](https://github.com/kagurazakarasen/TalkMakerToEpub/blob/master/Doc/cap6.png)
 
